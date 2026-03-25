@@ -1,0 +1,9 @@
+# Level 1
+id=level1
+name=Level 1
+time_limit_sec=30
+skewer_capacity=6
+spawn_interval_sec=0.95
+spawn_min_interval_sec=0.55
+spawn_ramp_duration_sec=60
+gravity=520

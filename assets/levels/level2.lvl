@@ -1,0 +1,9 @@
+# Level 2
+id=level2
+name=Level 2
+time_limit_sec=35
+skewer_capacity=8
+spawn_interval_sec=0.9
+spawn_min_interval_sec=0.5
+spawn_ramp_duration_sec=60
+gravity=560

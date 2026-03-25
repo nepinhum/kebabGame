@@ -1,0 +1,9 @@
+# Level 3
+id=level3
+name=Level 3
+time_limit_sec=40
+skewer_capacity=10
+spawn_interval_sec=0.85
+spawn_min_interval_sec=0.45
+spawn_ramp_duration_sec=60
+gravity=600
